@@ -18,7 +18,7 @@
 
 **Yoni Goldberg**
 
-Speaking about this soon at the following conferences: City.js Athens 🇬🇷, React.Next Tel-Aviv 🇮🇱, Render Atlanta 🇺🇸 
+Speaking about this soon at the following conferences: City.js Athens 🇬🇷, React.Next Tel-Aviv 🇮🇱, Render Atlanta 🇺🇸
 
 <img width="50" height="50" src="graphics/team/michael.jpg"/>
 
